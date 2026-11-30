@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:18:33.832Z",
+  "updated": "2026-11-30T17:15:46.379Z",
   "season": "2026/2027",
   "teams": [
     {
@@ -694,31 +694,6 @@
       "url": "https://comps.basketball.bg/game-384803"
     },
     {
-      "id": "bfb-385397",
-      "source": "bfb",
-      "team": "u15",
-      "competition": "Девойки 15г.",
-      "phase": "ЗАПАД",
-      "round": 5,
-      "date": "2026-12-05",
-      "time": "10:00",
-      "start": "2026-12-05T10:00:00+02:00",
-      "venue": null,
-      "home": {
-        "name": "Шампион 2006",
-        "logo": "assets/logos/bfb/clubs-20170606132219.jpg",
-        "isUs": false
-      },
-      "away": {
-        "name": "Септември 97",
-        "logo": "assets/logos/bfb/clubs-20250725084541.jpg",
-        "isUs": true
-      },
-      "score": null,
-      "liveUrl": null,
-      "url": "https://comps.basketball.bg/game-385397"
-    },
-    {
       "id": "bfb-385096",
       "source": "bfb",
       "team": "u13",
@@ -742,6 +717,31 @@
       "score": null,
       "liveUrl": null,
       "url": "https://comps.basketball.bg/game-385096"
+    },
+    {
+      "id": "bfb-385397",
+      "source": "bfb",
+      "team": "u15",
+      "competition": "Девойки 15г.",
+      "phase": "ЗАПАД",
+      "round": 5,
+      "date": "2026-12-05",
+      "time": "12:30",
+      "start": "2026-12-05T12:30:00+02:00",
+      "venue": "Септември - София",
+      "home": {
+        "name": "Шампион 2006",
+        "logo": "assets/logos/bfb/clubs-20170606132219.jpg",
+        "isUs": false
+      },
+      "away": {
+        "name": "Септември 97",
+        "logo": "assets/logos/bfb/clubs-20250725084541.jpg",
+        "isUs": true
+      },
+      "score": null,
+      "liveUrl": null,
+      "url": "https://comps.basketball.bg/game-385397"
     },
     {
       "id": "bfb-385232",
