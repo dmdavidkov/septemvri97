@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T11:14:24.603Z",
+  "updated": "2026-12-06T23:18:01.089Z",
   "season": "2026/2027",
   "teams": [
     {
@@ -803,6 +803,31 @@
       "url": "https://comps.basketball.bg/game-384807"
     },
     {
+      "id": "bfb-385061",
+      "source": "bfb",
+      "team": "u14",
+      "competition": "Момичета 14г.",
+      "phase": "Елитна група ЗАПАД",
+      "round": 1,
+      "date": "2026-12-13",
+      "time": "10:00",
+      "start": "2026-12-13T10:00:00+02:00",
+      "venue": null,
+      "home": {
+        "name": "Рилски спортист",
+        "logo": "assets/logos/bfb/clubs-20250527185844.png",
+        "isUs": false
+      },
+      "away": {
+        "name": "Септември 97",
+        "logo": "assets/logos/bfb/clubs-20250725084541.jpg",
+        "isUs": true
+      },
+      "score": null,
+      "liveUrl": null,
+      "url": "https://comps.basketball.bg/game-385061"
+    },
+    {
       "id": "bfb-384810",
       "source": "bfb",
       "team": "women",
@@ -926,31 +951,6 @@
       "score": null,
       "liveUrl": null,
       "url": "https://comps.basketball.bg/game-384814"
-    },
-    {
-      "id": "bfb-385061",
-      "source": "bfb",
-      "team": "u14",
-      "competition": "Момичета 14г.",
-      "phase": "Елитна група ЗАПАД",
-      "round": 1,
-      "date": "2027-01-10",
-      "time": "10:00",
-      "start": "2027-01-10T10:00:00+02:00",
-      "venue": null,
-      "home": {
-        "name": "Рилски спортист",
-        "logo": "assets/logos/bfb/clubs-20250527185844.png",
-        "isUs": false
-      },
-      "away": {
-        "name": "Септември 97",
-        "logo": "assets/logos/bfb/clubs-20250725084541.jpg",
-        "isUs": true
-      },
-      "score": null,
-      "liveUrl": null,
-      "url": "https://comps.basketball.bg/game-385061"
     },
     {
       "id": "bfb-385401",
