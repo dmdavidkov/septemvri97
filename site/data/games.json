@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:18:01.089Z",
+  "updated": "2026-12-07T16:54:36.924Z",
   "season": "2026/2027",
   "teams": [
     {
@@ -778,31 +778,6 @@
       "url": "https://comps.basketball.bg/game-385136"
     },
     {
-      "id": "bfb-384807",
-      "source": "bfb",
-      "team": "women",
-      "competition": "А група Жени",
-      "phase": "Редовен сезон",
-      "round": 9,
-      "date": "2026-12-12",
-      "time": "15:30",
-      "start": "2026-12-12T15:30:00+02:00",
-      "venue": "Арена СамЕЛион - Самоков",
-      "home": {
-        "name": "Рилски спортист",
-        "logo": "assets/logos/bfb/clubs-20250527185844.png",
-        "isUs": false
-      },
-      "away": {
-        "name": "Септември 97",
-        "logo": "assets/logos/bfb/clubs-20250725084541.jpg",
-        "isUs": true
-      },
-      "score": null,
-      "liveUrl": null,
-      "url": "https://comps.basketball.bg/game-384807"
-    },
-    {
       "id": "bfb-385061",
       "source": "bfb",
       "team": "u14",
@@ -826,6 +801,31 @@
       "score": null,
       "liveUrl": null,
       "url": "https://comps.basketball.bg/game-385061"
+    },
+    {
+      "id": "bfb-384807",
+      "source": "bfb",
+      "team": "women",
+      "competition": "А група Жени",
+      "phase": "Редовен сезон",
+      "round": 9,
+      "date": "2026-12-16",
+      "time": "14:30",
+      "start": "2026-12-16T14:30:00+02:00",
+      "venue": "Арена СамЕЛион - Самоков",
+      "home": {
+        "name": "Рилски спортист",
+        "logo": "assets/logos/bfb/clubs-20250527185844.png",
+        "isUs": false
+      },
+      "away": {
+        "name": "Септември 97",
+        "logo": "assets/logos/bfb/clubs-20250725084541.jpg",
+        "isUs": true
+      },
+      "score": null,
+      "liveUrl": null,
+      "url": "https://comps.basketball.bg/game-384807"
     },
     {
       "id": "bfb-384810",
