@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:39:55.171Z",
+  "updated": "2026-12-08T20:21:07.568Z",
   "season": "2026/2027",
   "teams": [
     {
@@ -753,31 +753,6 @@
       "url": "https://comps.basketball.bg/game-385397"
     },
     {
-      "id": "bfb-385136",
-      "source": "bfb",
-      "team": "u19",
-      "competition": "Девойки 19г.",
-      "phase": "Елитна група ЗАПАД",
-      "round": 5,
-      "date": "2026-12-10",
-      "time": "18:30",
-      "start": "2026-12-10T18:30:00+02:00",
-      "venue": "Септември - София",
-      "home": {
-        "name": "Септември 97",
-        "logo": "assets/logos/bfb/clubs-20250725084541.jpg",
-        "isUs": true
-      },
-      "away": {
-        "name": "Славия-1921",
-        "logo": "assets/logos/bfb/clubs-20250801105430.jpg",
-        "isUs": false
-      },
-      "score": null,
-      "liveUrl": "https://tv.basketball.bg/index.php?i_id=385136",
-      "url": "https://comps.basketball.bg/game-385136"
-    },
-    {
       "id": "bfb-385061",
       "source": "bfb",
       "team": "u14",
@@ -785,9 +760,9 @@
       "phase": "Елитна група ЗАПАД",
       "round": 1,
       "date": "2026-12-13",
-      "time": "10:00",
-      "start": "2026-12-13T10:00:00+02:00",
-      "venue": null,
+      "time": "15:30",
+      "start": "2026-12-13T15:30:00+02:00",
+      "venue": "ст. Славия - София",
       "home": {
         "name": "Рилски спортист",
         "logo": "assets/logos/bfb/clubs-20250527185844.png",
