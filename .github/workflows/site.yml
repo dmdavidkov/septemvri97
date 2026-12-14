@@ -99,7 +99,7 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           # Repository variable: links of posts the site must not show (wiki: Новини от Facebook).
           FB_HIDE: ${{ vars.FB_HIDE }}
-          # Temporary secret for filling the site after a gap (CLAUDE.md). Delete it after one run.
+          # Temporary secret for filling the site after a gap (AGENTS.md). Delete it after one run.
           FB_SEED: ${{ secrets.FB_SEED }}
         run: |
           if [ "$SCHEDULE" = "$QUICK" ]; then npm run posts -- --keep; else npm run posts; fi
