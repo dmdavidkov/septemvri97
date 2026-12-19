@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:25:54.207Z",
+  "updated": "2026-12-19T19:12:21.365Z",
   "season": "2026/2027",
   "teams": [
     {
@@ -829,7 +829,10 @@
         "logo": "assets/logos/bfb/clubs-20250527185704.png",
         "isUs": false
       },
-      "score": null,
+      "score": {
+        "home": 54,
+        "away": 94
+      },
       "liveUrl": "https://tv.basketball.bg/index.php?i_id=384810",
       "url": "https://comps.basketball.bg/game-384810"
     },
